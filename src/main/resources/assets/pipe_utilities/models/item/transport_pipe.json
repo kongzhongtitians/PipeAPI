@@ -1,5 +1,5 @@
 {
-  "parent": "pipe_api:block/transporter_node",
+  "parent": "pipe_utilities:block/transport_pipe",
   "display": {
     "thirdperson": {
       "rotation": [

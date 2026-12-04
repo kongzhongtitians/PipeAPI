@@ -3,8 +3,8 @@
 	"textures": {
 		"particle": "minecraft:block/hopper_inside",
 		"1": "block/beacon",
-		"2": "pipe_api:block/hopperin",
-		"3": "pipe_api:block/hopperout"
+		"2": "pipe_utilities:block/hopperin",
+		"3": "pipe_utilities:block/hopperout"
 	},
 	"elements": [
 		{

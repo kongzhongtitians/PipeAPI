@@ -61,7 +61,7 @@ public class NodeUpgradeItemFilter extends Item {
             MenuProvider menuProvider = new MenuProvider() {
                 @Override
                 public Component getDisplayName() {
-                    return Component.translatable("item.pipe_api.node_upgrade_item_filter");
+                    return Component.translatable("item.pipe_utilities.node_upgrade_item_filter");
                 }
 
                 @Nullable

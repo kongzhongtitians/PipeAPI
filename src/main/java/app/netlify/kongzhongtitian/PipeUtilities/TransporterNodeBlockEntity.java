@@ -526,7 +526,7 @@ public class TransporterNodeBlockEntity extends BlockEntity implements MenuProvi
 
     @Override
     public Component getDisplayName() {
-        return Component.translatable("block.pipe_api.transporter_node");
+        return Component.translatable("block.pipe_utilities.transporter_node");
     }
 
     @Nullable

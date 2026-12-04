@@ -506,7 +506,7 @@ public class FluidTransporterNodeBlockEntity extends BlockEntity implements Menu
 
     @Override
     public Component getDisplayName() {
-        return Component.translatable("block.pipe_api.fluid_transporter_node");
+        return Component.translatable("block.pipe_utilities.fluid_transporter_node");
     }
 
     @Nullable

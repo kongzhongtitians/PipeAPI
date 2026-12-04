@@ -1,5 +1,5 @@
 {
-  "parent": "pipe_api:block/void_hopper",
+  "parent": "pipe_utilities:block/void_hopper",
   "display": {
     "thirdperson": {
       "rotation": [

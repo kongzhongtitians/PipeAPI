@@ -42,16 +42,16 @@ public class FluidTransporterNodeScreen extends AbstractContainerScreen<FluidTra
         if (be != null) {
             FluidStack fluid = be.getFluidTank().getFluid();
             String fluidName = fluid.isEmpty()
-                    ? Component.translatable("gui.pipe_api.fluid_empty").getString()
+                    ? Component.translatable("gui.pipe_utilities.fluid_empty").getString()
                     : fluid.getDisplayName().getString();
             int amount = be.getFluidTank().getFluidAmount();
             int capacity = be.getFluidTank().getCapacity();
 
             gui.drawString(this.font,
-                    Component.translatable("gui.pipe_api.fluid_type", fluidName),
+                    Component.translatable("gui.pipe_utilities.fluid_type", fluidName),
                     leftPos + 8, topPos + 20, 0xFFFFFF, false);
             gui.drawString(this.font,
-                    Component.translatable("gui.pipe_api.fluid_amount", amount, capacity),
+                    Component.translatable("gui.pipe_utilities.fluid_amount", amount, capacity),
                     leftPos + 8, topPos + 34, 0xFFFFFF, false);
 
             // 新增：显示当前速度倍率

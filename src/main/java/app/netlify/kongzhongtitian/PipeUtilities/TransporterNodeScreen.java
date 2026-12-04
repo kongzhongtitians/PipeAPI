@@ -22,7 +22,7 @@ import static java.lang.Boolean.TRUE;
 public class TransporterNodeScreen extends AbstractContainerScreen<TransporterNodeMenu> {
     private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath(PipeAPI.MODID, "textures/screen/xiang.png");
 
-    private static final MutableComponent[] DIRECTION_SHORT = {Component.translatable("gui.pipe_api.east_short"), Component.translatable("gui.pipe_api.south_short"), Component.translatable("gui.pipe_api.west_short"), Component.translatable("gui.pipe_api.north_short"), Component.translatable("gui.pipe_api.up_short"),Component.translatable("gui.pipe_api.down_short")};
+    private static final MutableComponent[] DIRECTION_SHORT = {Component.translatable("gui.pipe_utilities.east_short"), Component.translatable("gui.pipe_utilities.south_short"), Component.translatable("gui.pipe_utilities.west_short"), Component.translatable("gui.pipe_utilities.north_short"), Component.translatable("gui.pipe_utilities.up_short"),Component.translatable("gui.pipe_utilities.down_short")};
 
     // 槽位坐标 —— 与 TransporterNodeMenu 保持一致
     private static final int CACHE_X    = TransporterNodeMenu.CACHE_X;
@@ -102,10 +102,10 @@ public class TransporterNodeScreen extends AbstractContainerScreen<TransporterNo
         this.renderBackground(gui);
         super.render(gui, mouseX, mouseY, delta);
 
-        drawSlotLabel(gui, CACHE_X,    CACHE_Y+YPLUS,    Component.translatable("gui.pipe_api.c"), 0xFF888888);
-        drawSlotLabel(gui, FILTER_X,   FILTER_Y+YPLUS,   Component.translatable("gui.pipe_api.f"), 0xFF888888);
-        drawSlotLabel(gui, SPEED_X,    SPEED_Y+YPLUS,    Component.translatable("gui.pipe_api.s"), 0xFF888888);
-        drawSlotLabel(gui, RESERVED_X, RESERVED_Y+YPLUS, Component.translatable("gui.pipe_api.r"), 0xFF888888);
+        drawSlotLabel(gui, CACHE_X,    CACHE_Y+YPLUS,    Component.translatable("gui.pipe_utilities.c"), 0xFF888888);
+        drawSlotLabel(gui, FILTER_X,   FILTER_Y+YPLUS,   Component.translatable("gui.pipe_utilities.f"), 0xFF888888);
+        drawSlotLabel(gui, SPEED_X,    SPEED_Y+YPLUS,    Component.translatable("gui.pipe_utilities.s"), 0xFF888888);
+        drawSlotLabel(gui, RESERVED_X, RESERVED_Y+YPLUS, Component.translatable("gui.pipe_utilities.r"), 0xFF888888);
 
         // ---- 方向槽下方的 E S W N U D 标注 ----
         for (int i = 0; i < TransporterNodeBlockEntity.DIR_SLOT_COUNT; i++) {
@@ -144,12 +144,12 @@ public class TransporterNodeScreen extends AbstractContainerScreen<TransporterNo
 
             MutableComponent dirIn;
             switch (dirIdx) {
-                case 0:  dirIn = Component.translatable("gui.pipe_api.east");  break;
-                case 1:  dirIn = Component.translatable("gui.pipe_api.south"); break;
-                case 2:  dirIn = Component.translatable("gui.pipe_api.west");  break;
-                case 3:  dirIn = Component.translatable("gui.pipe_api.north"); break;
-                case 4:  dirIn = Component.translatable("gui.pipe_api.up");    break;
-                case 5:  dirIn = Component.translatable("gui.pipe_api.down");  break;
+                case 0:  dirIn = Component.translatable("gui.pipe_utilities.east");  break;
+                case 1:  dirIn = Component.translatable("gui.pipe_utilities.south"); break;
+                case 2:  dirIn = Component.translatable("gui.pipe_utilities.west");  break;
+                case 3:  dirIn = Component.translatable("gui.pipe_utilities.north"); break;
+                case 4:  dirIn = Component.translatable("gui.pipe_utilities.up");    break;
+                case 5:  dirIn = Component.translatable("gui.pipe_utilities.down");  break;
                 default: dirIn = Component.literal("?");
             }
             lines.add(dirIn);
@@ -172,9 +172,9 @@ public class TransporterNodeScreen extends AbstractContainerScreen<TransporterNo
             ItemStack torch = this.menu.getSlot(
                     TransporterNodeBlockEntity.SLOT_DIR_START + dirIdx).getItem();
             if (!torch.isEmpty()) {
-                lines.add(Component.translatable("gui.pipe_api.enabled"));
+                lines.add(Component.translatable("gui.pipe_utilities.enabled"));
             } else {
-                lines.add(Component.translatable("gui.pipe_api.disabled"));
+                lines.add(Component.translatable("gui.pipe_utilities.disabled"));
             }
 
             gui.renderTooltip(this.font, lines, Optional.empty(), ItemStack.EMPTY, mouseX, mouseY);

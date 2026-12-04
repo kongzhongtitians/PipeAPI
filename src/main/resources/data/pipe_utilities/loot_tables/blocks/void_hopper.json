@@ -11,7 +11,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "pipe_api:transport_pipe"
+          "name": "pipe_utilities:void_hopper"
         }
       ],
       "rolls": 1.0
